@@ -8,7 +8,7 @@ description.en = "Let a team rank options on their phones and find a fair winner
 description.de = "Team-Abstimmungen per Handy mit QR-Code-Beitritt, fair ausgewertet nach der Schulze-Methode"
 description.fr = "Votes d'équipe sur mobile avec QR code, départagés équitablement par la méthode Schulze"
 
-version = "1.1.1~ynh1"
+version = "1.1.1~ynh2"
 
 maintainers = ["nebocamin"]
 

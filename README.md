@@ -14,7 +14,7 @@
   <img src="doc/screenshots/result.png" alt="Result" width="220">
 </p>
 
-**Shipped version:** 1.1.1~ynh1
+**Shipped version:** 1.1.1~ynh2
 
 ## Installation
 
