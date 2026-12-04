@@ -1,0 +1,68 @@
+#:schema https://raw.githubusercontent.com/YunoHost/apps/main/schemas/manifest.v2.schema.json
+
+packaging_format = 2
+
+id = "schulze-vote"
+name = "Schulze-Abstimmung"
+description.en = "Let a team rank options on their phones and find a fair winner using the Schulze method"
+description.de = "Team-Abstimmungen per Handy mit QR-Code-Beitritt, fair ausgewertet nach der Schulze-Methode"
+description.fr = "Votes d'équipe sur mobile avec QR code, départagés équitablement par la méthode Schulze"
+
+version = "1.1.0~ynh1"
+
+maintainers = ["nebocamin"]
+
+[upstream]
+license = "AGPL-3.0-only"
+userdoc = "https://github.com/nebocamin/schulze-vote#readme"
+code = "https://github.com/nebocamin/schulze-vote"
+
+[integration]
+yunohost = ">= 12.1.17"
+helpers_version = "2.1"
+architectures = "all"
+multi_instance = true
+
+ldap = "not_relevant"
+sso = "not_relevant"
+
+disk = "50M"
+ram.build = "200M"
+ram.runtime = "60M"
+
+[install]
+    [install.domain]
+    type = "domain"
+
+    [install.path]
+    type = "path"
+    default = "/abstimmung"
+
+    [install.init_main_permission]
+    help.en = "Participants join by QR code without a YunoHost account, so the app is usually public (visitors)."
+    help.de = "Teilnehmende treten per QR-Code ohne YunoHost-Konto bei, daher ist die App normalerweise öffentlich (visitors)."
+    help.fr = "Les participants rejoignent par QR code sans compte YunoHost, l'app est donc normalement publique (visitors)."
+    type = "group"
+    default = "visitors"
+
+[resources]
+    [resources.sources]
+
+    [resources.sources.main]
+    url = "https://github.com/nebocamin/schulze-vote/archive/refs/tags/v1.1.0.tar.gz"
+    sha256 = "7552d2efc2f2bf5b53267972c63387e8c9a1ce3e81be12de3d05d0c55ede5b5a"
+    autoupdate.strategy = "latest_github_tag"
+
+    [resources.system_user]
+
+    [resources.install_dir]
+
+    [resources.data_dir]
+
+    [resources.permissions]
+    main.url = "/"
+
+    [resources.ports]
+
+    [resources.nodejs]
+    version = "24"
